@@ -10,8 +10,8 @@ var ABOUT = {
   title: "Hello",
   image: "mii.png",
   paragraphs: [
-    "Dylan Littlefield is a multifaceted creator based in Falmouth and Bournemouth. He is working towards a degree in Game Development: Programming at Falmouth University, where he builds games, tools and interactive experiences.",
-    "In his personal practice, Dylan is focused on building things he finds interesting. His work spans a variety of techniques and interests, from film and digital photography to technical art and modelling.",
+    "I am a multifaceted creator based in Falmouth and Bournemouth. I am working towards a degree in Game Development: Programming at Falmouth University, where I builds games, tools and interactive experiences.",
+    "In my personal practice, I am focused on building things i find interesting. My work spans a variety of techniques and interests, from film and digital photography to technical art and modelling.",
     
   ]
 };
